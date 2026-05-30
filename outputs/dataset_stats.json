@@ -1,0 +1,60 @@
+{
+  "dataset_size": {
+    "total_documents": 791,
+    "train_documents": 591,
+    "dev_documents": 100,
+    "test_documents": 100,
+    "total_mentions": 6885,
+    "unique_disease_strings": 2025
+  },
+  "mentions_per_document": {
+    "min": 0,
+    "max": 30,
+    "mean": 8.7,
+    "median": 8.0
+  },
+  "class_distribution": {
+    "Modifier": {
+      "count": 1771,
+      "percentage": 25.72
+    },
+    "DiseaseClass": {
+      "count": 1028,
+      "percentage": 14.93
+    },
+    "CompositeMention": {
+      "count": 173,
+      "percentage": 2.51
+    },
+    "SpecificDisease": {
+      "count": 3913,
+      "percentage": 56.83
+    }
+  },
+  "span_length_stats_chars": {
+    "Modifier": {
+      "min": 2,
+      "max": 73,
+      "mean": 8.97,
+      "median": 4.0
+    },
+    "DiseaseClass": {
+      "min": 3,
+      "max": 82,
+      "mean": 19.26,
+      "median": 18.0
+    },
+    "CompositeMention": {
+      "min": 6,
+      "max": 78,
+      "mean": 34.05,
+      "median": 33.0
+    },
+    "SpecificDisease": {
+      "min": 1,
+      "max": 78,
+      "mean": 16.14,
+      "median": 15.0
+    }
+  }
+}
